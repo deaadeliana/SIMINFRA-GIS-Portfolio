@@ -32,14 +32,14 @@ Pengunjung dapat mengaktifkan beberapa layer spasial tanpa harus menunggu layer 
 
 Selama proses berlangsung, panel status menampilkan jumlah layer yang **selesai**, **sedang dimuat**, dan **menunggu**, beserta progres setiap layer.
 
-![Beberapa layer selesai dimuat secara asinkron](images/01-pemuatan-layer-asinkron.png)
+![Beberapa layer selesai dimuat secara asinkron](images/images/01-pemuatan-layer-asinkron.png)
 
 ### Pengelolaan Layer Aktif
 
 - **Batas layer aktif:** paling banyak **5 layer aktif** secara bersamaan. Jika batas tercapai, sistem menampilkan pemberitahuan *"Batas Layer Aktif Tercapai"* agar pengunjung menonaktifkan salah satu layer terlebih dahulu.
 - **Nonaktifkan Semua:** tombol di bagian bawah panel Layer Peta untuk menonaktifkan seluruh layer aktif dalam satu klik. Layer tertentu tetap bisa dinonaktifkan satu per satu melalui tombol toggle.
 
-![Pemberitahuan batas 5 layer aktif dan indikator pemuatan](images/02-batas-layer-aktif.png)
+![Pemberitahuan batas 5 layer aktif dan indikator pemuatan](images/images/02-batas-layer-aktif.png)
 
 ### Legenda Peta Dinamis
 
@@ -49,11 +49,11 @@ Legenda menampilkan warna atau simbol beserta nama setiap layer yang sedang akti
 
 Pencarian lokasi memprioritaskan hasil di wilayah Kabupaten Grobogan. Hasil yang berada di luar wilayah diberi label **"Di luar Grobogan"**.
 
-![Hasil pencarian dengan label Di luar Grobogan](images/03-pencarian-lokasi.png)
+![Hasil pencarian dengan label Di luar Grobogan](images/images/03-pencarian-lokasi.png)
 
 Jika pengunjung tetap memilih lokasi di luar Kabupaten Grobogan, sistem menampilkan pemberitahuan dan menyediakan tombol **Kembali ke Grobogan** untuk mengembalikan tampilan peta ke wilayah Grobogan.
 
-![Pemberitahuan lokasi di luar Grobogan dan tombol Kembali ke Grobogan](images/04-lokasi-di-luar-grobogan.png)
+![Pemberitahuan lokasi di luar Grobogan dan tombol Kembali ke Grobogan](images/images/04-lokasi-di-luar-grobogan.png)
 
 ### Penyesuaian Panel saat Street View
 
@@ -73,15 +73,15 @@ Setiap layer memiliki tautan **Lihat metadata** pada panel Layer Peta. Pengunjun
 - Pencarian data melalui kolom **Cari Peta** serta penyaringan berdasarkan **Jenis Peta** dan **Status** (*public/private*).
 - Tabel menampilkan ukuran file dan tanggal unggah. Tombol aksi **Kelola Layer**, **Metadata**, **Edit**, dan **Hapus** diberi jarak dan warna berbeda untuk mengurangi risiko salah klik.
 
-![Pencarian dan penyaringan data peta di halaman admin](images/05-admin-pencarian-filter-data-peta.png)
+![Pencarian dan penyaringan data peta di halaman admin](images/images/05-admin-pencarian-filter-data-peta.png)
 
 ### Tambah dan Import Peta dalam Satu Formulir
 
 Admin dapat mengisi informasi peta, mengatur tampilan layer (warna area dan garis), melengkapi metadata, dan mengunggah file GeoJSON dalam satu formulir, baik melalui halaman **Tambah Peta** maupun **Import Peta**.
 
-![Formulir Tambah Peta](images/06-admin-tambah-peta.png)
+![Formulir Tambah Peta](images/images/06-admin-tambah-peta.png)
 
-![Formulir Import Peta](images/07-admin-import-peta.png)
+![Formulir Import Peta](images/images/07-admin-import-peta.png)
 
 ### Edit Peta dan Validasi Data
 
@@ -112,7 +112,7 @@ Judul, kategori, dan status publikasi terisi otomatis mengikuti data peta. Metad
 - Data yang dihapus tidak langsung hilang, tetapi dipindahkan ke halaman **Data Terhapus**.
 - Di halaman tersebut admin dapat **Pulihkan** data atau **Hapus Permanen**. Data yang sudah berada di Data Terhapus selama **30 hari** dihapus permanen secara otomatis.
 
-![Halaman Data Terhapus dengan pemberitahuan penghapusan otomatis 30 hari](images/08-admin-data-terhapus.png)
+![Halaman Data Terhapus dengan pemberitahuan penghapusan otomatis 30 hari](images/images/08-admin-data-terhapus.png)
 
 ---
 
