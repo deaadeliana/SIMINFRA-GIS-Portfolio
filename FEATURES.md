@@ -4,8 +4,6 @@ Dokumentasi fitur pengembangan dan penyempurnaan Sistem Informasi Peta Infrastru
 
 Dokumen ini menjelaskan fitur yang dikembangkan selama kegiatan magang sebagai Web Developer Intern di CV Trainit Cipta Informatika.
 
-![Halaman Peta Pola Ruang](docs/images/01-pola-ruang-layer-aktif.png)
-
 ---
 
 ## Table of Contents
@@ -54,7 +52,7 @@ Bagian ini berfokus pada pemilihan, pemuatan, dan pengelolaan layer spasial.
 
 Layer ditampilkan dalam panel berdasarkan kelompok atau kategori pola ruang. Informasi yang ditampilkan meliputi nama layer, tahun data, dan ukuran file.
 
-![Halaman Peta Pola Ruang dengan Beberapa Layer Aktif](docs/images/01-pola-ruang-layer-aktif.png)
+![Halaman Peta Pola Ruang dengan Beberapa Layer Aktif](images/01-pola-ruang-layer-aktif.png)
 *Gambar 1. Halaman Peta Pola Ruang dengan beberapa layer aktif*
 
 **2. Filter Layer**
@@ -67,7 +65,7 @@ Pengunjung dapat mencari dan menyaring layer berdasarkan:
 
 Pengunjung juga dapat mengurutkan daftar berdasarkan nama (A–Z) atau data terbaru. Pilihan filter disimpan berdasarkan jenis peta.
 
-![Dialog Filter Layer](docs/images/02-filter-layer.png)
+![Dialog Filter Layer](images/02-filter-layer.png)
 *Gambar 2. Dialog Filter Layer*
 
 **3. Asynchronous Layer Loading**
@@ -84,7 +82,7 @@ Menampilkan informasi proses pemuatan layer yang mencakup:
 - Jumlah layer yang menunggu antrean.
 - Progres pemuatan setiap layer.
 
-![Indikator Kemajuan Pemuatan Layer](docs/images/03-indikator-pemuatan.png)
+![Indikator Kemajuan Pemuatan Layer](images/03-indikator-pemuatan.png)
 *Gambar 3. Indikator Kemajuan Pemuatan Layer*
 
 **5. Active Layer Limitation**
@@ -93,7 +91,7 @@ Menerapkan batas maksimal delapan layer aktif untuk menjaga pengelolaan tampilan
 
 Ketika batas tercapai, sistem menampilkan notifikasi bahwa jumlah layer aktif telah mencapai batas maksimum.
 
-![Pemberitahuan Batas Layer Aktif Tercapai](docs/images/04-batas-layer-aktif.png)
+![Pemberitahuan Batas Layer Aktif Tercapai](images/04-batas-layer-aktif.png)
 *Gambar 4. Pemberitahuan Batas Layer Aktif Tercapai*
 
 **6. Layer Deactivation**
@@ -102,7 +100,7 @@ Pengunjung dapat menonaktifkan layer melalui tombol toggle pada masing-masing la
 
 Tersedia juga fungsi untuk menonaktifkan seluruh layer sekaligus melalui tombol Nonaktifkan Semua atau Hapus Semua.
 
-![Tampilan Setelah Seluruh Layer Dinonaktifkan](docs/images/05-semua-layer-nonaktif.png)
+![Tampilan Setelah Seluruh Layer Dinonaktifkan](images/05-semua-layer-nonaktif.png)
 *Gambar 5. Tampilan Setelah Seluruh Layer Dinonaktifkan*
 
 ### 2.2 Layer Information
@@ -121,7 +119,7 @@ Menampilkan informasi atribut dari objek geografis yang dipilih pada peta.
 
 Informasi ini membantu pengunjung memahami karakteristik objek berdasarkan data spasial yang tersedia.
 
-![Atribut Objek pada Peta](docs/images/06-atribut-objek.png)
+![Atribut Objek pada Peta](images/06-atribut-objek.png)
 *Gambar 6. Atribut Objek pada Peta*
 
 **9. Layer Symbology**
@@ -145,7 +143,7 @@ Informasi yang ditampilkan mencakup:
 - Informasi dataset.
 - Penanggung jawab data.
 
-![Dialog Metadata Dataset](docs/images/07-metadata-dataset.png)
+![Dialog Metadata Dataset](images/07-metadata-dataset.png)
 *Gambar 7. Dialog Metadata Dataset*
 
 **12. Layer Download**
@@ -165,7 +163,7 @@ Menyediakan tiga pilihan tampilan peta dasar:
 
 Pengunjung dapat mengganti tampilan sesuai kebutuhan eksplorasi geografis.
 
-![Peta Pola Ruang dengan Basemap Satelit](docs/images/08-basemap-satelit.png)
+![Peta Pola Ruang dengan Basemap Satelit](images/08-basemap-satelit.png)
 *Gambar 8. Peta Pola Ruang dengan Basemap Satelit*
 
 **14. Coordinate Search**
@@ -178,14 +176,14 @@ Menyediakan pencarian lokasi berdasarkan koordinat dengan beberapa format:
 
 Pencarian difokuskan pada wilayah Kabupaten Grobogan.
 
-![Panel Pencarian Koordinat](docs/images/09-pencarian-koordinat.png)
+![Panel Pencarian Koordinat](images/09-pencarian-koordinat.png)
 *Gambar 9. Panel Pencarian Koordinat*
 
 **15. Location Outside Grobogan Indicator**
 
 Memberikan penanda atau notifikasi ketika hasil pencarian lokasi berada di luar batas administratif Kabupaten Grobogan.
 
-![Pemberitahuan Lokasi di Luar Grobogan](docs/images/10-di-luar-grobogan.png)
+![Pemberitahuan Lokasi di Luar Grobogan](images/10-di-luar-grobogan.png)
 *Gambar 10. Pemberitahuan Lokasi di Luar Grobogan*
 
 **16. Home Navigation**
@@ -210,7 +208,7 @@ Menyesuaikan tampilan panel ketika fitur Street View diaktifkan.
 
 Panel Layer Peta disembunyikan selama Street View aktif dan ditampilkan kembali setelah Street View ditutup.
 
-![Panel Layer Peta Disembunyikan saat Street View Aktif](docs/images/11-street-view.png)
+![Panel Layer Peta Disembunyikan saat Street View Aktif](images/11-street-view.png)
 *Gambar 11. Panel Layer Peta Disembunyikan saat Street View Aktif*
 
 ### 2.4 Map Utilities
@@ -219,14 +217,14 @@ Panel Layer Peta disembunyikan selama Street View aktif dan ditampilkan kembali 
 
 Menyediakan alat bantu pengukuran pada peta untuk mendukung eksplorasi informasi geografis.
 
-![Alat Peta untuk Pengukuran](docs/images/12-alat-peta.png)
+![Alat Peta untuk Pengukuran](images/12-alat-peta.png)
 *Gambar 12. Alat Peta untuk Pengukuran*
 
 **21. Share Active Layers**
 
 Memungkinkan pengunjung membagikan kombinasi layer yang sedang aktif sehingga konfigurasi tampilan peta dapat dibagikan kepada pengguna lain.
 
-![Fitur Bagikan Layer Aktif](docs/images/13-bagikan-layer.png)
+![Fitur Bagikan Layer Aktif](images/13-bagikan-layer.png)
 *Gambar 13. Fitur Bagikan Layer Aktif*
 
 ---
@@ -249,7 +247,7 @@ Menyediakan navigasi pengelolaan peta berdasarkan kategori:
 
 Menu aktif diberikan penanda untuk membantu administrator mengetahui kategori yang sedang dibuka.
 
-![Halaman Daftar Peta Pola Ruang pada Admin](docs/images/14-admin-daftar-peta.png)
+![Halaman Daftar Peta Pola Ruang pada Admin](images/14-admin-daftar-peta.png)
 *Gambar 14. Halaman Daftar Peta Pola Ruang pada Admin*
 
 **2. Map Data Table**
@@ -285,7 +283,7 @@ Menyediakan penyaringan data berdasarkan:
 - Format file.
 - Tahun data.
 
-![Filter Daftar Peta pada Admin](docs/images/15-admin-filter.png)
+![Filter Daftar Peta pada Admin](images/15-admin-filter.png)
 *Gambar 15. Filter Daftar Peta pada Admin*
 
 **5. Individual Publication Status Management**
@@ -294,21 +292,21 @@ Administrator dapat mengubah status publikasi masing-masing peta antara Draft, U
 
 Akun OPD tidak memiliki kewenangan untuk menetapkan status Tayang.
 
-![Ubah Status per Peta pada Admin](docs/images/16-admin-ubah-status.png)
+![Ubah Status per Peta pada Admin](images/16-admin-ubah-status.png)
 *Gambar 16. Ubah status per peta pada admin*
 
 **6. Bulk Publication Status Update**
 
 Memungkinkan administrator memilih beberapa data peta dan mengubah status publikasinya secara bersamaan.
 
-![Ubah Status Massal pada Admin](docs/images/17-admin-status-massal.png)
+![Ubah Status Massal pada Admin](images/17-admin-status-massal.png)
 *Gambar 17. Ubah status massal pada admin*
 
 **7. Map Detail**
 
 Menyediakan halaman detail peta yang menampilkan identitas layer, status publikasi, dan riwayat perubahan.
 
-![Halaman Detail Peta](docs/images/18-admin-detail-peta.png)
+![Halaman Detail Peta](images/18-admin-detail-peta.png)
 *Gambar 18. Halaman Detail Peta*
 
 ### 3.2 Map Creation and Editing
@@ -322,7 +320,7 @@ Menyediakan formulir pembuatan layer baru dengan informasi:
 
 Sistem membuat draft GeoJSON kosong dan mengarahkan administrator ke editor visual untuk menggambar atau mengimpor data spasial.
 
-![Formulir Buat Layer Baru](docs/images/19-admin-buat-layer.png)
+![Formulir Buat Layer Baru](images/19-admin-buat-layer.png)
 *Gambar 19. Formulir Buat Layer Baru*
 
 **9. Edit Map Identity and Validation**
@@ -331,7 +329,7 @@ Memungkinkan administrator memperbarui identitas peta, termasuk nama, OPD, tahun
 
 Sistem melakukan validasi kolom wajib dan menolak penyimpanan apabila informasi yang diperlukan belum lengkap.
 
-![Formulir Ubah Identitas dengan Pesan Validasi](docs/images/20-admin-validasi-identitas.png)
+![Formulir Ubah Identitas dengan Pesan Validasi](images/20-admin-validasi-identitas.png)
 *Gambar 20. Formulir Ubah Identitas dengan Pesan Validasi Kolom Wajib*
 
 **10. Visual Layer Editor**
@@ -348,7 +346,7 @@ Fungsi yang tersedia:
 
 Setiap penyimpanan menghasilkan revisi baru sehingga file sebelumnya tidak langsung ditimpa.
 
-![Editor Visual Layer](docs/images/21-admin-editor-visual.png)
+![Editor Visual Layer](images/21-admin-editor-visual.png)
 *Gambar 21. Editor Visual Layer*
 
 **11. Import and Replace Spatial Files**
@@ -363,7 +361,7 @@ Menyediakan pengaturan tampilan objek geografis, meliputi:
 - Ikon objek.
 - Pencarian ikon melalui panel Simbol Tersedia.
 
-![Dialog Simbologi Objek](docs/images/22-admin-simbologi.png)
+![Dialog Simbologi Objek](images/22-admin-simbologi.png)
 *Gambar 22. Dialog Simbologi Objek*
 
 **13. Attribute Management**
@@ -377,14 +375,14 @@ Administrator dapat:
 - Mencari nilai atribut.
 - Mengekspor data atribut ke format CSV.
 
-![Halaman Kelola Atribut](docs/images/23-admin-kelola-atribut.png)
+![Halaman Kelola Atribut](images/23-admin-kelola-atribut.png)
 *Gambar 23. Halaman Kelola Atribut*
 
 **14. Quick Legend Editor**
 
 Memungkinkan administrator mengganti nama simbol pada legenda berdasarkan atribut kategori tanpa harus membuka editor visual.
 
-![Halaman Legenda Cepat](docs/images/24-admin-legenda-cepat.png)
+![Halaman Legenda Cepat](images/24-admin-legenda-cepat.png)
 *Gambar 24. Halaman Legenda Cepat*
 
 **15. Map Metadata Management**
@@ -398,7 +396,7 @@ Menyediakan formulir pengelolaan metadata dataset yang mencakup:
 
 Metadata yang telah diisi dapat ditampilkan pada halaman pengunjung.
 
-![Halaman Metadata Peta](docs/images/25-admin-metadata.png)
+![Halaman Metadata Peta](images/25-admin-metadata.png)
 *Gambar 25. Halaman Metadata Peta*
 
 ### 3.3 Quality Control and Revision
@@ -416,7 +414,7 @@ Informasi yang ditampilkan meliputi:
 - Rincian berdasarkan kolom atribut.
 - Kelengkapan metadata.
 
-![Halaman Pemeriksaan Kualitas Layer](docs/images/26-admin-kualitas-layer.png)
+![Halaman Pemeriksaan Kualitas Layer](images/26-admin-kualitas-layer.png)
 *Gambar 26. Halaman Pemeriksaan Kualitas Layer*
 
 **17. Revision History**
@@ -425,7 +423,7 @@ Menyediakan riwayat revisi file dan daftar 30 aktivitas terakhir.
 
 Administrator dapat melihat perubahan yang pernah dilakukan dan memulihkan revisi sebelumnya.
 
-![Halaman Riwayat Revisi](docs/images/27-admin-riwayat-revisi.png)
+![Halaman Riwayat Revisi](images/27-admin-riwayat-revisi.png)
 *Gambar 27. Halaman Riwayat Revisi*
 
 **18. Revision and Source File Download**
@@ -436,14 +434,14 @@ Memungkinkan administrator mengunduh file revisi maupun file sumber asli yang te
 
 Menyediakan fitur preview untuk melihat tampilan layer seperti pada halaman pengunjung sebelum layer dipublikasikan dengan status Tayang.
 
-![Preview Layer pada Admin](docs/images/28-admin-preview.png)
+![Preview Layer pada Admin](images/28-admin-preview.png)
 *Gambar 28. Preview Layer pada Admin*
 
 **20. Layer Download from Admin**
 
 Administrator dapat mengunduh berkas layer melalui menu aksi Kelola pada daftar peta.
 
-![Menu Aksi Kelola pada Daftar Peta](docs/images/29-admin-menu-kelola.png)
+![Menu Aksi Kelola pada Daftar Peta](images/29-admin-menu-kelola.png)
 *Gambar 29. Menu Aksi Kelola pada Daftar Peta*
 
 ### 3.4 Data Deletion and Recovery
@@ -454,7 +452,7 @@ Menyediakan dialog konfirmasi sebelum data peta dihapus.
 
 Penghapusan dilakukan secara nonpermanen. Data dikeluarkan dari katalog, sementara file fisiknya tetap disimpan.
 
-![Dialog Konfirmasi Hapus Data Peta](docs/images/30-admin-konfirmasi-hapus.png)
+![Dialog Konfirmasi Hapus Data Peta](images/30-admin-konfirmasi-hapus.png)
 *Gambar 30. Dialog Konfirmasi Hapus Data Peta*
 
 **22. Trash and Data Recovery**
@@ -463,7 +461,7 @@ Menyediakan halaman Tong Sampah untuk menampilkan data peta yang telah dihapus.
 
 Administrator dapat memulihkan data melalui tombol Pulihkan. Setelah dipulihkan, status peta kembali menjadi Draft.
 
-![Halaman Tong Sampah](docs/images/31-admin-tong-sampah.png)
+![Halaman Tong Sampah](images/31-admin-tong-sampah.png)
 *Gambar 31. Halaman Tong Sampah*
 
 ### 3.5 Access Control
